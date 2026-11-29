@@ -5,7 +5,7 @@ name = "pypi"
 
 [packages]
 ansible-cmdb = ">=1.31"
-ansible-core = ">=2.13.0"
+ansible-core = ">=2.16.19rc1"
 #jmespath = "==0.10.0"
 zabbix-api = "==0.5.4"
 netaddr = ">=0.8.0"
